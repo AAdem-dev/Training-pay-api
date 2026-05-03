@@ -1,0 +1,258 @@
+.phone {
+	width: 70%;
+	margin-left: 20px;
+}
+.hero {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	margin-top: 30px;
+}
+
+.small-form-top h1 {
+	margin-bottom: 50px;
+	text-align: center;
+}
+
+
+.partner-part {
+	display: grid;
+	grid-template-columns: 90%;
+	background-color: var(--color-secondary-Mirrage-Blue);
+	color: #6c8294;
+	margin-top: 10px;
+	padding-bottom: 40px;
+	gap: 30px;
+	height: 100vh;
+	justify-content: space-around;
+}
+
+.partner-part h3 {
+	font-size: var(--typography-heading-h3-big);
+	font-family: var(--font-family-DM);
+	font-weight: var(--typography-heading-h3-big-line);
+	color: var(--color-secondary-Link-Water-White);
+}
+.position-organizer .body-text {
+	text-align: center;
+}
+
+
+
+.small-form-top {
+	margin-bottom: 100px;
+}
+.position-organizer {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+.features {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: var(--color-secondary-Light-San-Juan-Blue);
+	margin-bottom: 20px;
+}
+.feat-desc h3 {
+	font-family: var(--font-family-DM);
+}
+.feat-desc {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.ex-image {
+	display: flex;
+	justify-content: center;
+	width: 50%;
+}
+.ex-image-spe {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+.ex-images img {
+	width: 20%;
+}
+.benefits {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+}
+#special-slot {
+	border-radius: 50px;
+	padding: 35px 30px;
+}
+.image-slot {
+	background-color: var(--color-secondary-San-Juan-Blue);
+	border-radius: 50px;
+	padding: 27px 30px;
+	margin-top: 30px;
+}
+.benefits-desc {
+	text-align: center;
+	width: 85%;
+}
+.benefits-desc .body-text {
+	color: var(--color-secondary-Light-San-Juan-Blue);
+}
+
+@media screen and (min-width: 768px) {
+	.benefits-section {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-row: 1fr;
+	}
+	.benefits {
+		display: flex;
+		align-items: center;
+	}
+	.benefits-desc {
+		width: 80%;
+		text-align: center;
+	}
+
+	.phone {
+		margin-left: 60px;
+		width: 50%;
+	}
+
+	.small-form-top h1 {
+		font-family: var(--font-family-DM);
+		width: 80%;
+		font-weight: 400;
+		text-align: center;
+	}
+	
+	form p {
+		text-align: center;
+	}
+
+	.small-form-top {
+		flex-direction: column;
+		width: 100%;
+		display: flex;
+		align-items: center;
+	}
+	
+	
+	.partner-part .body-text {
+		width: 60%;
+	}
+	.position-organizer h3 {
+		font-size: var(--typography-heading-h2-regular);
+	}
+	.feat-desc h3 {
+		font-size: var(--typography-heading-h2-regular);
+		line-height: var(--typography-heading-h2-regular);
+	}
+	.feat-desc {
+		width: 75%;
+	}
+	.partner-part {
+		height: fit-content;
+	}
+}
+@media screen and (min-width: 1440px) {
+	
+
+	.phone {
+		width: 20%;
+		position: absolute;
+		top: 125px;
+		right: 200px;
+	}
+	.small-form-top {
+		display: flex;
+		width: 50%;
+		margin-top: 100px;
+	}
+	.small-form-top h1 {
+		font-size: var(--typography-heading-h1-large);
+		line-height: var(--typography-heading-h1-large);
+		width: 60%;
+		text-align: left;
+	}
+	.small-form-top .enter-email {
+		display: flex;
+		flex-direction: column;
+		align-items: start;
+		width: 60%;
+	}
+
+	form p {
+		text-align: left;
+	}
+
+	.small-form-top {
+		flex-direction: column;
+		width: 55%;
+		justify-content: left;
+		align-items: center;
+	}
+	.partner-part {
+		display: flex;
+		flex-direction: row-reverse;
+		align-items: center;
+		justify-content: center;
+		padding-top: 100px;
+	}
+	.position-organizer {
+		width: 50%;
+		text-align: left;
+		display: flex;
+		align-items: flex-start;
+		gap: 20px;
+	}
+	.partner-logos {
+		margin-top: 0px;
+	}
+	.position-organizer .body-text,
+	.position-organizer h3 {
+		text-align: left;
+	}
+	.partner-part .body-text {
+		width: 50%;
+	}
+	.feat-desc {
+		width: 50%;
+	}
+	.features {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+	}
+	.ex-image-spe {
+		width: 50%;
+	}
+	.feat-desc {
+		text-align: left;
+		width: 23%;
+	}
+	#feature-inverted-image {
+		display: flex;
+		flex-direction: row-reverse;
+	}
+	.ex-image img {
+		width: 30%;
+	}
+	#features-text-direction {
+		text-align: right;
+	}
+	.benefits-desc {
+		width: 75%;
+	}
+	.benefits-section {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-rows: 1fr;
+	}
+	
+}
